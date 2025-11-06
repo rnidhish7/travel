@@ -1,0 +1,114 @@
+/* Basic Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif; /* A simple, common font choice */
+    color: #333; /* Default text color */
+}
+
+/* Header and Navigation Bar */
+header {
+    background-color: #A50000; /* Deep Red for the navigation bar background */
+    width: 100%;
+    position: absolute; /* Allows content to scroll behind it if needed */
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Keeps logo and links separate */
+    align-items: center;
+    padding: 0 20px;
+    height: 50px;
+}
+
+.logo {
+    color: white; /* White text for the main title */
+    font-size: 1.5em;
+    font-weight: normal; /* To match the image's lighter weight */
+    padding-left: 20px; /* Slight left spacing for visual balance */
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%); /* Centering the main logo/title */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    position: absolute; /* Positioning the links section */
+    top: 50px; /* Just below the red bar */
+    left: 50%;
+    transform: translateX(-50%); /* Centering the navigation links */
+    width: 300px; /* Estimated width for the links */
+    justify-content: space-around;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white; /* White text for the links */
+    padding: 15px 15px;
+    display: block;
+    font-size: 1.1em;
+}
+
+/* Hero Section (Background Image and Content) */
+.hero-section {
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    background: url('path/to/your/background-image.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    text-align: center;
+}
+
+.hero-content {
+    /* Adding a slight background or shadow might be necessary for readability, 
+       but based on the image, the text is just white/light-colored */
+    padding-top: 250px; /* Pushing content down to account for the image and header */
+    color: white;
+}
+
+.hero-content h2 {
+    color: white;
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    color: white;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* Explore Places Button */
+.explore-btn {
+    background-color: #007bff; /* Bright Blue */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+}
+
+.explore-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Footer (Copyright Text) */
+footer {
+    position: absolute;
+    bottom: 5px;
+    width: 100%;
+    text-align: center;
+}
+
+.copyright {
+    color: #fff; /* White/Light color for copyright text */
+    font-size: 0.8em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5); /* Slight shadow for visibility */
+}

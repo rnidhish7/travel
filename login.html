@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Booking | Travel World</title>
+
+<style>
+/* ---------- GENERAL ---------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('wood-bg.jpg'); /* use your wooden texture */
+  background-size: cover;
+  background-attachment: fixed;
+  color: #222;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  background-color: #8b0000;
+  display: flex;
+  justify-content: center;
+  padding: 14px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 25px;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+/* ---------- HEADING ---------- */
+h1 {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  margin-top: 50px;
+  font-size: 34px;
+  color: #2c2c2c;
+}
+
+/* ---------- FORM ---------- */
+.form-box {
+  width: 380px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus {
+  border-color: #8b0000;
+  outline: none;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #8b0000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+  background-color: #a00000;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  margin-top: 60px;
+  color: #333;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+  <a href="trv.html">Home</a>
+  <a href="places.html">Places</a>
+  <a href="about.html">About</a>
+  <a href="e-booking.html">E-Booking</a>
+</div>
+
+<h1>“Ready to Explore the Unexplored?”</h1>
+
+<!-- Form -->
+<div class="form-box">
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" required>
+
+    <label for="destination">Travel Destination:</label>
+    <input type="text" id="destination" required>
+
+    <input type="submit" value="Submit">
+  </form>
+</div>
+
+<footer>© 2025 Travel World</footer>
+
+</body>
+</html>
